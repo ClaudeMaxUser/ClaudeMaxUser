@@ -205,6 +205,6 @@ _↳ what's playing while the build runs_
 
 <br/><br/>
 
-*Last updated: November 30, 2026 — 05:35 UTC*
+*Last updated: December 01, 2026 — 13:31 UTC*
 
 </div>
